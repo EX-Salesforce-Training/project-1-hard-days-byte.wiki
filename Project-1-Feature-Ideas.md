@@ -1,8 +1,8 @@
-Recruiting Portal
+Recruiting Portal (Josh)
  - Link Applications to users
  - Test Candidates
 
-Student Portal
+Student Portal (Michelle)
  - Access to courses and products
 
 Leaderboard (David)
@@ -11,5 +11,6 @@ Leaderboard (David)
 Store (Numair)
  - Textbooks, Courses, etc.
 
+Optional:
 Tutoring Sessions
  - Scheduling Sessions for Tutor/Learner
