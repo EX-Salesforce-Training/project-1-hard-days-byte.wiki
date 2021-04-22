@@ -3,15 +3,15 @@
 ## API NAME:
 ## Child List Name:
 
-| Required Fields  |                 |
-|------------------|-----------------|
-| API Name         | Data Type       |
+| Required Fields  |                 |                 |
+|------------------|-----------------|-----------------|
+| Name             | API Name        | Data Type       |
 
-| List Views       |                 |
-|------------------|-----------------|
-| API Name         | Type of List    |
+| List Views       |                  |                 |
+|------------------|------------------|-----------------|
+| Name             | API Name         | Type of List    |
 
-| Triggers         |                 |
+| Trigger Name     |                 |
 |------------------|-----------------|
 | Handler Method   | Short desc      |
 
