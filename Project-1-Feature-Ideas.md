@@ -10,8 +10,6 @@ Leaderboard (David)
 
 Store (Numair)
  - Textbooks, Courses, etc.
-
-Optional:
-
-Tutoring Sessions
+---
+Optional: Tutoring Sessions
  - Scheduling Sessions for Tutor/Learner
