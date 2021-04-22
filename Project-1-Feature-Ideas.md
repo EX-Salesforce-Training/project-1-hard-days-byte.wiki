@@ -5,10 +5,10 @@ Recruiting Portal
 Student Portal
  - Access to courses and products
 
-Leaderboard
+Leaderboard (David)
  - Courses Completed with quizzed validation for points
 
-Store 
+Store (Numair)
  - Textbooks, Courses, etc.
 
 Tutoring Sessions
