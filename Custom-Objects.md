@@ -1,10 +1,10 @@
 # Custom Objects
 
-[Candidate](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Candidate)
+[Candidate](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Custom-Object:-Candidate)
 
-[Job Application](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Job-Application)
+[Job Application](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Custom-Object:-Job-Application)
 
-[Offer](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Offer)
+[Offer](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Custom-Object:-Offer)
 
-[Position](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Position)
+[Position](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Custom-Object:-Position)
 
