@@ -3,7 +3,7 @@
 
 | Required Fields  |                 |                 |
 |------------------|-----------------|-----------------|
-| Name             | API Name        | Data Type       |
+| Label            | API Name        | Data Type       |
 | Status           | Status__c       | Picklist        |
 
 | Optional Fields        |                           |                     |
