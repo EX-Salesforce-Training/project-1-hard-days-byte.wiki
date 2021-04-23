@@ -17,7 +17,7 @@
 
 | List Views       |                 |                 |
 |------------------|-----------------|-----------------|
-| **Label **       | **API Name**    | **Filter Scope**    |
+| **Label**        | **API Name**    | **Filter Scope**    |
 | All              | All             | Everything      |
 
 | Trigger Name         |                       |
