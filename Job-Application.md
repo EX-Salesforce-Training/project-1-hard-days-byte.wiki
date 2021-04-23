@@ -4,15 +4,16 @@
 | Required Fields  |                 |                 |
 |------------------|-----------------|-----------------|
 | Label            | API Name        | Data Type       |
+| Position         | Position__c     | MasterDetail    |
 | Status           | Status__c       | Picklist        |
+
+
 
 | Optional Fields        |                           |                     |
 |------------------------|---------------------------|---------------------|
 | Label                  | API Name                  | Data Type           |
 | Candidate              | Candidate__c              | Lookup              |
 | Name                   | Name__c                   | Formula             |
-| Position               | Position__c               | MasterDetail        |
-
 
 | List Views       |                 |                 |
 |------------------|-----------------|-----------------|
