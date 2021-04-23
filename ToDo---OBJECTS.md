@@ -1,35 +1,21 @@
 ***David***
-
-Course
-
-Development Team
-
-Learner Access
-
-Lesson
+-Course
+-Development Team
+-Learner Access
+-Lesson
 
 ***Josh***
-
-Candidate
-
-Job Application
-
-Offer
-
-Position
+-Candidate
+-Job Application
+-Offer
+-Position
 
 ***Michelle***
-
-QA Review
-
-Session
-
-Tutor
+-QA Review
+-Session
+-Tutor
 
 ***Numair***
-
-Course Developer
-
-Line Item
-
-Tutor Application
+-Course Developer
+-Line Item
+-Tutor Application
