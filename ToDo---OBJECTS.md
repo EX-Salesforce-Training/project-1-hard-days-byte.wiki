@@ -1,8 +1,8 @@
 ***David***
--Course
--Development Team
--Learner Access
--Lesson
+- Course
+- Development Team
+- Learner Access
+- Lesson
 
 ***Josh***
 -Candidate
