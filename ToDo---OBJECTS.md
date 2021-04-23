@@ -1,4 +1,4 @@
-**David**
+***David***
 
 Course
 
@@ -8,7 +8,7 @@ Learner Access
 
 Lesson
 
-**Josh**
+***Josh***
 
 Candidate
 
@@ -18,7 +18,7 @@ Offer
 
 Position
 
-**Michelle**
+***Michelle***
 
 QA Review
 
@@ -26,7 +26,7 @@ Session
 
 Tutor
 
-**Numair**
+***Numair***
 
 Course Developer
 
