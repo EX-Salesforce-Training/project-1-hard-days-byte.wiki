@@ -1,5 +1,3 @@
-# Object Name
-# Candidate
 ## API Name: Candidate__c
 ## Child List Name: Candidates 
 
