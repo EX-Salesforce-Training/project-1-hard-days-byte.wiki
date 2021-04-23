@@ -3,7 +3,7 @@
 
 | Required Fields  |                 |                 |
 |------------------|-----------------|-----------------|
-| Label        | **API Name**    | **Data Type**   |
+| **Label**        | **API Name**    | **Data Type**   |
 | Position         | Position__c     | MasterDetail    |
 | Status           | Status__c       | Picklist        |
 
