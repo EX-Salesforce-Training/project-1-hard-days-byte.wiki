@@ -8,5 +8,5 @@
 
 [Position](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Custom-Object:-Position)
 
-[QA Review]
+[QA Review] (https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Custom-Object:-QA-Review#api-name-qa_review__c)
 
