@@ -1,5 +1,3 @@
-# Course_Developer__c
-
 ## API NAME: Course_Developer__c
 ## Child List Name: Course Developer
 
