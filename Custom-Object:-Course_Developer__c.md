@@ -5,7 +5,7 @@
 
 | Required Fields  |                 |                 |
 |------------------|-----------------|-----------------|
-| Name             | API Name        | Data Type       |
+| **Label**        | **API Name**    | **Data Type**   |
 | Education        | Education__c    | Multi-Select Picklist|
 
 | Optional Fields  |                 |                 |
