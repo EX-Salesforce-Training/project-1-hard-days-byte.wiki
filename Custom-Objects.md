@@ -12,5 +12,5 @@
 
 [Session](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Custom-Object:-Session#api-name-session__c)
 
-[Tutor]
+[Tutor](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Custom-Object:-Tutor#api-name-tutor__c)
 
