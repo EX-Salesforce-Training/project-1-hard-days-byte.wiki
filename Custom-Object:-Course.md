@@ -33,5 +33,8 @@
 
 | Trigger Name     |                 |
 |------------------|-----------------|
-| Handler Method   | Short desc      |
+| FlagQAReview     | Creates QA Review Task and assigns to QA Tester Queue upon course creation. |
+| CreateProducts   | Creates a product record for each new Course created. [TODO: also delete] |
+| CheckApproval    | Before delete, check that Approved_for_Deletion__c is checked. If not, prevent delete |
+| SendMail         | Sends email to the head of Content Development to alert them to the new course. |
 
