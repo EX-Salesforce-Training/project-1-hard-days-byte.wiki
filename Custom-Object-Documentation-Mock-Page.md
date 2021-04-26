@@ -2,7 +2,6 @@
 
 ## API NAME:
 ## Child List Name:
-## Child Relationship Name: 
 
 | Required Fields  |                 |                 |
 |------------------|-----------------|-----------------|
