@@ -5,7 +5,8 @@
 | Required Fields  |                 |                 |
 |------------------|-----------------|-----------------|
 |Label             |API Name         |Data Type        |
-|Active (?)        |Email__c         |Email            |
+|Active            |Active__c        |Checkbox         |
+|Email             |Email__c         |Email            |
 |Qualifications    |Qualifications__c|TextArea         |
 |Tutor Account     |Tutor_Account__c |MasterDetail     | 
                                       
