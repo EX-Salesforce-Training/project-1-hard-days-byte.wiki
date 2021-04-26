@@ -29,7 +29,7 @@
 
 | List Views       |                 |                 |
 |------------------|-----------------|-----------------|
-| Name             | API Name        | Type of List    |
+| All              | All             | Type of List    |
 
 | Trigger Name     |                 |
 |------------------|-----------------|
