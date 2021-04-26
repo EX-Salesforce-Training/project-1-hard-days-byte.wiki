@@ -1,5 +1,5 @@
 ***David***
-- Course
+- Course ✓
 - Development Team
 - Learner Access
 - Lesson
