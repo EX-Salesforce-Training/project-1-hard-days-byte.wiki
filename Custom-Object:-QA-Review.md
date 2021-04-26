@@ -5,8 +5,7 @@
 | Required Fields  |                 |                 |
 |------------------|-----------------|-----------------|
 |Label             | API Name        |Data Type        |
-|Review (?)        | Review__c       | HTML            |
-|Status            | Status__c       | Picklist 
+|Status            | Status__c       | Picklist        |
                                        ('New', 'Acknowledged', 'Closed')
                                         
 
@@ -19,6 +18,7 @@
 | Lesson                 | Lesson__c                 | Lookup              |
 | Review Type            | Review_Type__c            | Picklist            |
 | Reviewer               | Reviewer__c               | Lookup              |
+|Review (?)              | Review__c                 | HTML            |
 
 
 | List Views       |                 |                 |
