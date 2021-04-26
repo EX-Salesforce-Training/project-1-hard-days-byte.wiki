@@ -1,7 +1,7 @@
 # Course
 
 ## API NAME: Course__c
-## Child List Name:
+## Child List Name: Courses
 
 | Required Fields  |                 |                 |
 |------------------|-----------------|-----------------|
