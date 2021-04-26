@@ -8,13 +8,14 @@
 | Learner Since    | Learner_Since__c| Date            |
 | Qualifications   | Qualifications__c| TextArea       |
 | Status           | Status__c       | Picklist        |
+| Learner Account  | Learner_Account__c| MasterDetail  |
 
 | Optional Fields  |                 |                 |
 |------------------|-----------------|-----------------|
 | **Label**        | **API Name**    | **Data Type**   |
 | Date Closed      | Date_Closed__c  | Date            |
 | Language(s)      | Language_s__c   | Multi-Select Picklist|
-| Learner Account  | Learner_Account__c| MasterDetail  |
+
 
 | List Views       |                 |                 |
 |------------------|-----------------|-----------------|
