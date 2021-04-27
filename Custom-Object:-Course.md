@@ -3,11 +3,6 @@
 ## API NAME: Course__c
 ## Child List Name: Courses
 
-### Required Fields
-| Name             | API Name        | Data Type       |
-|------------------|-----------------|-----------------|
-| Name             | API Name        | Data Type       |
-
 ### Optional Fields
 | Name             | API Name        | Data Type       |
 |------------------|-----------------|-----------------|
