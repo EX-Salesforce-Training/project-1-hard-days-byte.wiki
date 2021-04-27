@@ -1,7 +1,7 @@
 # Lesson
 
 ## API NAME: Lesson__c
-## Child List Name: 
+## Child List Name: Lessons
 
 ### Required Fields
 | Name             | API Name        | Data Type       |
