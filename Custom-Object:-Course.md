@@ -3,11 +3,13 @@
 ## API NAME: Course__c
 ## Child List Name: Courses
 
-| Required Fields  |                 |                 |
+### Required Fields
+| Name             | API Name        | Data Type       |
 |------------------|-----------------|-----------------|
 | Name             | API Name        | Data Type       |
 
-| Optional Fields  |                 |                 |
+### Optional Fields
+| Name             | API Name        | Data Type       |
 |------------------|-----------------|-----------------|
 | Approval Status  | Approval_Status__c | Picklist     |
 | Approved for Deletion  | Approved_for_Deletion__c | Checkbox |
@@ -26,13 +28,14 @@
 | Synced to Frontend? | Synced_to_Frontend__c | Checkbox |
 | Tutor            | Tutor__c        | Lookup          |
 
-
-| List Views       |                 |                 |
+### List Views
+| Name             | API Name        | Data Type       |
 |------------------|-----------------|-----------------|
 | All              | All             | Everything      |
 
-| Trigger Name     |                 |
-|------------------|-----------------|
+### Triggers
+| Name             | Short Description        |
+|------------------|--------------------------|
 | FlagQAReview     | Creates QA Review Task and assigns to QA Tester Queue upon course creation. |
 | CreateProducts   | Creates a product record for each new Course created. [TODO: also delete] |
 | CheckApproval    | Before delete, check that Approved_for_Deletion__c is checked. If not, prevent delete |
