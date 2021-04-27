@@ -1,8 +1,8 @@
 ***David***
 - Course ✓
 - Development Team ✓
-- Learner Access
-- Lesson
+- Learner Access ✓
+- Lesson ✓
 
 ***Josh***
 - Candidate
