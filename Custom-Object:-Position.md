@@ -14,8 +14,10 @@
 |------------------------|---------------------------|---------------------|
 | **Label**              | **API Name**              | **Data Type**       |
 | Date Closed            | Date_Closed__c            | Date                |
-| Date Openend           | Date_Openend__c           | Date                |
+| Date Opened            | Date_Opened__c            | Date                |
+| Description            | Description__c            | TextArea            |
 | Education              | Education__c              | TextArea            |
+| Name                   | Name__c                   | Text                |
 | Start Date             | Start_Date__c             | Date                |
 | Type                   | Type__c                   | Picklist            |
 
