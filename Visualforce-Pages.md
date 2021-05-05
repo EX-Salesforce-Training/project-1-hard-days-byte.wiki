@@ -11,8 +11,8 @@
 
 ## Leaderboard
 - [Leaderboard](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-Leaderboard)
-- [LeaderboardView](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-LeaderboardView)
 - [Quiz](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-Quiz)
+- [QuizLeaderboard](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-QuizLeaderboard)
 - [QuizResults](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-QuizResults)
 
 ## Jobs Board
