@@ -10,10 +10,10 @@
 ## Learner Portal
 
 ## Leaderboard
-- Leaderboard
-- Quiz
-- QuizResults
-- Leaderboard View
+- [Leaderboard](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-Leaderboard)
+- [LeaderboardView](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-LeaderboardView)
+- [Quiz](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-Quiz)
+- [QuizResults](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-QuizResults)
 
 ## Jobs Board
  - [Recruiting Landing](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-RecruitingLanding)
