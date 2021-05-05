@@ -8,7 +8,7 @@
 |------------------|-----------------|-----------------|
 | Access Since     | Access_Since__c | Date            |
 | Course           | Course__c       | MasterDetail(Course__c) |
-| Account          | Account__c      | MasterDetail(Account) |
+| Learner          | Learner__c      | MasterDetail(Contact) |
 
 ### Optional Fields
 | Name             | API Name        | Data Type       |
