@@ -29,3 +29,9 @@
  - [Resume Review](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-ResumeReview)
  - [Candidate Success](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-CandidateSuccess)
  - [Candidate Failure](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-CandidateFailure)
+
+## Learner Page 
+- [Learner/Account Page](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/blob/newmaintwo/theLanguageEmporium/force-app/main/default/pages/learner.page)
+- [Session Page] (https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/blob/newmaintwo/theLanguageEmporium/force-app/main/default/pages/Session.page)
+- [Booked Session] (https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/blob/newmaintwo/theLanguageEmporium/force-app/main/default/pages/BookedLesson.page)
+
