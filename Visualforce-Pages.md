@@ -10,6 +10,10 @@
 ## Learner Portal
 
 ## Leaderboard
+### Controllers
+- [LeaderboardController](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-LeaderboardController)
+- [QuizController](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-QuizController)
+### Visualforce Pages
 - [Leaderboard](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-Leaderboard)
 - [Quiz](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-Quiz)
 - [QuizLeaderboard](https://github.com/EX-Salesforce-Training/project-1-hard-days-byte/wiki/Visualforce-Page:-QuizLeaderboard)
